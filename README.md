@@ -1,0 +1,2 @@
+# teq
+Komputasi Aljabar Linier
